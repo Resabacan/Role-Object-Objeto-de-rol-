@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="690" viewBox="0 0 1100 690">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6" fill="none" stroke="#425466" stroke-width="1.4"/></marker></defs>
+<rect width="1100" height="690" fill="#f7f8fc"/>
+<text x="550" y="45" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold" fill="#27364b">UML — Role Object | TendaK 2WD</text>
+<!-- Entity -->
+<rect x="390" y="105" width="330" height="210" rx="8" fill="#fff" stroke="#53677f" stroke-width="2"/>
+<rect x="390" y="105" width="330" height="42" rx="8" fill="#e9e4fb"/>
+<text x="555" y="133" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">DispositivoTendaK</text>
+<line x1="390" y1="147" x2="720" y2="147" stroke="#53677f"/>
+<text x="410" y="174" font-family="Arial" font-size="15">- numeroSerie: String</text>
+<text x="410" y="197" font-family="Arial" font-size="15">- rolesActivos: Map</text>
+<line x1="390" y1="211" x2="720" y2="211" stroke="#53677f"/>
+<text x="410" y="239" font-family="Arial" font-size="14">+ agregarRol(rol)</text>
+<text x="410" y="262" font-family="Arial" font-size="14">+ obtenerRol(id)</text>
+<text x="410" y="285" font-family="Arial" font-size="14">+ quitarRol(id)</text>
+<text x="410" y="305" font-family="Arial" font-size="14">+ ejecutarRol(id)</text>
+<!-- Interface -->
+<rect x="410" y="390" width="290" height="125" rx="8" fill="#fff" stroke="#53677f" stroke-width="2"/>
+<rect x="410" y="390" width="290" height="42" rx="8" fill="#dff2ed"/>
+<text x="555" y="416" text-anchor="middle" font-family="Arial" font-size="13" fill="#365">«interface»</text>
+<text x="555" y="453" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold">RolTendaK</text>
+<line x1="410" y1="463" x2="700" y2="463" stroke="#53677f"/>
+<text x="430" y="489" font-family="Arial" font-size="14">+ obtenerIdentificador()</text>
+<text x="430" y="508" font-family="Arial" font-size="14">+ ejecutar(dispositivo)</text>
+<!-- Roles -->
+<rect x="65" y="555" width="390" height="95" rx="8" fill="#fff" stroke="#53677f" stroke-width="2"/>
+<rect x="65" y="555" width="390" height="38" rx="8" fill="#fff0d9"/>
+<text x="260" y="580" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">RolConduccionManual</text>
+<text x="85" y="620" font-family="Arial" font-size="14">- orden: String</text><text x="85" y="641" font-family="Arial" font-size="14">+ ejecutar(dispositivo)</text>
+<rect x="645" y="555" width="390" height="95" rx="8" fill="#fff" stroke="#53677f" stroke-width="2"/>
+<rect x="645" y="555" width="390" height="38" rx="8" fill="#fff0d9"/>
+<text x="840" y="580" text-anchor="middle" font-family="Arial" font-size="17" font-weight="bold">RolExploracionSegura</text>
+<text x="665" y="620" font-family="Arial" font-size="14">- distanciaCentimetros: double</text><text x="665" y="641" font-family="Arial" font-size="14">+ ejecutar(dispositivo)</text>
+<!-- relations -->
+<path d="M555 315 L555 390" stroke="#425466" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="570" y="355" font-family="Arial" font-size="13" fill="#425466">administra 0..*</text>
+<path d="M260 555 L260 535 L470 535 L470 515" fill="none" stroke="#425466" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M840 555 L840 535 L640 535 L640 515" fill="none" stroke="#425466" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="550" y="675" text-anchor="middle" font-family="Arial" font-size="13" fill="#53677f">Los roles implementan un contrato común y pueden coexistir en la misma entidad.</text>
+</svg>

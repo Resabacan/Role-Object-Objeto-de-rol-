@@ -1,0 +1,27 @@
+COMPILACIÓN: CORRECTA
+Comando: javac -encoding UTF-8 -d bin [archivos .java]
+
+EJECUCIÓN: CORRECTA
+Comando: java -cp bin mx.com.cuh.tendak.app.Principal
+
+SALIDA:
+=== DEMOSTRACIÓN ROLE OBJECT: TENDAK ===
+Rol agregado: Conducción manual
+Rol agregado: Exploración segura
+
+Identidad estable: TENDAK-2WD-001
+Cantidad de roles activos: 2
+- Conducción manual
+- Exploración segura
+
+--- Ejecución de roles ---
+[TENDAK-2WD-001] Orden manual procesada: avanzar a velocidad moderada.
+[TENDAK-2WD-001] Distancia simulada: 18.0 cm.
+Obstáculo cercano: detener el avance.
+
+--- Retiro de un rol ---
+Rol retirado: Conducción manual
+¿Exploración sigue activa? true
+¿Conducción manual sigue activa? false
+[TENDAK-2WD-001] Distancia simulada: 18.0 cm.
+Obstáculo cercano: detener el avance.
